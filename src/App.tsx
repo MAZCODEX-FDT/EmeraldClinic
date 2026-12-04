@@ -12,6 +12,9 @@ const Visit = lazy(() => import('@/site/pages/Visit'))
 const Contact = lazy(() => import('@/site/pages/Contact'))
 const DoctorsPage = lazy(() => import('@/site/pages/DoctorsPage'))
 const Book = lazy(() => import('@/site/pages/Book'))
+const BlogIndex = lazy(() => import('@/site/pages/Blog').then((m) => ({ default: m.BlogIndex })))
+const BlogArticle = lazy(() => import('@/site/pages/Blog').then((m) => ({ default: m.BlogArticle })))
+const BlogAdmin = lazy(() => import('@/dashboard/pages/BlogAdmin'))
 const Login = lazy(() => import('@/dashboard/Login'))
 const DashLayout = lazy(() => import('@/dashboard/DashLayout'))
 const Overview = lazy(() => import('@/dashboard/pages/Overview'))
@@ -50,6 +53,8 @@ export default function App() {
               <Route path="our-doctors" element={<DoctorsPage />} />
               <Route path="doctors" element={<Navigate to="/our-doctors" replace />} />
               <Route path="book" element={<Book />} />
+              <Route path="blog" element={<BlogIndex />} />
+              <Route path="blog/:slug" element={<BlogArticle />} />
             </Route>
             {/* The demo dashboard only exists off MazMed; on the clinic's domain MazMed is the dashboard. */}
             {!isLive && <>
@@ -65,6 +70,7 @@ export default function App() {
               <Route path="services" element={<ServicesAdmin />} />
               <Route path="doctors" element={<DoctorsAdmin />} />
               <Route path="reviews" element={<ReviewsAdmin />} />
+              <Route path="blog" element={<BlogAdmin />} />
               <Route path="finance" element={<Finance />} />
               <Route path="settings" element={<Settings />} />
             </Route>
