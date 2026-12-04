@@ -52,7 +52,7 @@ export function HeroLight() {
       <div className="relative isolate overflow-hidden jewel-bg rounded-[2rem] md:rounded-[2.75rem] lg:min-h-[calc(100svh-2rem)]">
         {wide && !prefersReducedMotion() && (
           <div className="absolute inset-0 -z-10 opacity-25 mix-blend-soft-light">
-            <Silk color="#0B7A57" sheenColor="#E6CF9E" speed={1.6} scale={1.25} noiseIntensity={0.6} rotation={0.4} />
+            <Silk color="#0B7A57" sheenColor="#E9DCC3" speed={1.6} scale={1.25} noiseIntensity={0.6} rotation={0.4} />
           </div>
         )}
 
