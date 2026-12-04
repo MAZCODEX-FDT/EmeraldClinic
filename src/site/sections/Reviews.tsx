@@ -15,6 +15,8 @@ export function Reviews() {
   const mine = useMemo(() => [...visible.filter((r) => isAr(r.review) === (lang === 'ar')), ...visible.filter((r) => isAr(r.review) !== (lang === 'ar'))], [visible, lang])
   const svc = (id: number | null) => { const s = services.find((x) => x.id === id); return s ? l(s, 'name') : '' }
 
+  if (visible.length < 3) return null
+
   return (
     <section id="reviews" className="glow-bg overflow-hidden px-6 py-28 md:py-36">
       <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-[1fr_1.1fr]">
