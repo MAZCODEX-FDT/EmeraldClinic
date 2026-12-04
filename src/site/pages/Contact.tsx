@@ -6,6 +6,7 @@ import { mazmed } from '@/lib/mazmed/client'
 import { egyptE164 } from '@/lib/mazmed/time'
 import { gsap, useGSAP } from '@/lib/gsap'
 import { PageHero } from './PageHero'
+import { trackLead } from '@/lib/analytics'
 
 /** Contact — messages go to MazMed as leads (POST /site/appointment → Enquiry). */
 export default function Contact() {
@@ -29,6 +30,7 @@ export default function Contact() {
       preferred_time: (f.preferred_time || null) as 'morning' | 'afternoon' | 'evening' | null, message: f.message, consent: f.consent,
     })
     if (!res.ok) { setErr(res.message); setState('idle'); return }
+    trackLead('contact_form')
     setState('done')
   }
 

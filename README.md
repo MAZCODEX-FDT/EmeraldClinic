@@ -78,3 +78,9 @@ npm run dev      # http://localhost:5173
 npm run build    # outputs dist/ (SPA — configure the host to rewrite all routes to index.html)
 ```
 For Bluehost / Apache, `public/.htaccess` already rewrites routes to `index.html`.
+
+## Analytics
+Google Analytics 4 and the Meta Pixel load only when their IDs are set at build time:
+`VITE_GA4_ID=G-XXXXXXXXXX` and `VITE_META_PIXEL_ID=123456789012345` in `.env.local` (or the build
+server's environment). Empty means off. Bookings, contact-form requests, WhatsApp and phone clicks
+are reported as leads. The dashboard never loads them.
