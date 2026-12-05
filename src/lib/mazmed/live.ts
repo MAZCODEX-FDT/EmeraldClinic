@@ -22,6 +22,8 @@ export type MazmedPage = {
   reviews: { id: number; name: string; review: string; rating: number; doctor_id: number | null; reply: string | null; created_at: string | null }[]
   modules: { online_booking: boolean; patient_portal: boolean }
   routes: { slots: string; booking: string; appointment: string; form: string; login: string; portal: string | null }
+  /** Optional: blog posts from MazMed. When missing, the site shows the posts bundled in src/content/blog-posts.ts. */
+  posts?: import('@/lib/blog').BlogPost[]
 }
 
 declare global {

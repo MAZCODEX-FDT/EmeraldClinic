@@ -50,6 +50,7 @@ export function Navbar() {
     { to: '/treatments', label: t.nav.services },
     { to: '/our-doctors', label: t.nav.doctors },
     { to: '/visit', label: t.nav.journey },
+    { to: '/blog', label: t.nav.blog },
     { to: '/contact', label: t.nav.contact },
   ]
 

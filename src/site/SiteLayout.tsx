@@ -4,6 +4,8 @@ import { useLenis } from 'lenis/react'
 import { SmoothScroll } from '@/components/SmoothScroll'
 import { Navbar } from './Navbar'
 import { Footer } from './Footer'
+import { WhatsAppFab } from './WhatsAppFab'
+import { startAnalytics } from '@/lib/analytics'
 
 function HashScroll() {
   const { hash, pathname } = useLocation()
@@ -17,12 +19,15 @@ function HashScroll() {
 }
 
 export function SiteLayout() {
+  // GA4 / Meta Pixel (off until VITE_GA4_ID / VITE_META_PIXEL_ID are set); public site only
+  useEffect(() => startAnalytics(), [])
   return (
     <SmoothScroll>
       <HashScroll />
       <Navbar />
       <main><Outlet /></main>
       <Footer />
+      <WhatsAppFab />
     </SmoothScroll>
   )
 }

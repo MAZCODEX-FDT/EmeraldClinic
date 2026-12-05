@@ -1,6 +1,6 @@
 const en = {
   brand: { name: 'Emarled', descriptor: 'Dental Clinic' },
-  nav: { home: 'Home', services: 'Treatments', doctors: 'Doctors', journey: 'Your visit', reviews: 'Patients', contact: 'Contact', book: 'Book a visit', dashboard: 'Clinic login', lang: 'عربي' },
+  nav: { home: 'Home', services: 'Treatments', doctors: 'Doctors', journey: 'Your visit', reviews: 'Patients', contact: 'Contact', blog: 'Journal', book: 'Book a visit', dashboard: 'Clinic login', lang: 'عربي' },
   hero: {
     eyebrow: 'Emarled Dental Clinic · Medical Center 3, Nasr City',
     title: 'We try to save your tooth.',
@@ -71,7 +71,7 @@ export type Content = typeof en
 
 const ar: Content = {
   brand: { name: 'Emarled', descriptor: 'لطب الأسنان' },
-  nav: { home: 'الرئيسية', services: 'العلاجات', doctors: 'الأطباء', journey: 'زيارتك', reviews: 'آراء المرضى', contact: 'تواصل', book: 'احجز زيارة', dashboard: 'دخول العيادة', lang: 'EN' },
+  nav: { home: 'الرئيسية', services: 'العلاجات', doctors: 'الأطباء', journey: 'زيارتك', reviews: 'آراء المرضى', contact: 'تواصل', blog: 'المدونة', book: 'احجز زيارة', dashboard: 'دخول العيادة', lang: 'EN' },
   hero: {
     eyebrow: 'Emarled Dental Clinic · ميديكال سنتر ٣، مدينة نصر',
     title: 'بنحاول نحافظ على سنتك.',

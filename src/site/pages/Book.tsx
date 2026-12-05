@@ -12,6 +12,7 @@ import { useLang, useL } from '@/lib/i18n'
 import { useDB, addDays, todayISO, money, doctorName, type Doctor } from '@/lib/store'
 import { mazmed } from '@/lib/mazmed/client'
 import { gsap, useGSAP } from '@/lib/gsap'
+import { trackLead } from '@/lib/analytics'
 
 type Step = 1 | 2 | 3 | 4 | 5
 
@@ -88,6 +89,7 @@ export default function Book() {
       if (/slot|taken|الموعد/i.test(res.message)) go(3)
       return
     }
+    trackLead('booking_form')
     setDone({ message: res.message, pay_url: res.pay_url }); go(5)
   }
 
