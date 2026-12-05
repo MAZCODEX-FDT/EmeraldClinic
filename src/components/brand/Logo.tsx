@@ -1,7 +1,7 @@
 import { useLang } from '@/lib/i18n'
 
 /**
- * Emarled's mark (brand guidelines v2): a tooth built from four overlapping translucent forms,
+ * Emerald's mark (brand guidelines v2): a tooth built from four overlapping translucent forms,
  * two halves and two crown ellipses. "light" is the colourway for light backgrounds,
  * "dark" the one for Emerald Deep. Exported from the brand guidelines in Canva.
  */

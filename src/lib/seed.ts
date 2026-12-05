@@ -172,7 +172,7 @@ export const doctors: Doctor[] = [
 ]
 
 export const branches: Branch[] = [{
-  id: 1, name: 'Emarled Dental Clinic — Medical Center 3, Nasr City', name_ar: 'Emarled Dental Clinic — ميديكال سنتر ٣، مدينة نصر',
+  id: 1, name: 'Emerald Dental Clinic — Medical Center 3, Nasr City', name_ar: 'إميرالد لطب الأسنان — ميديكال سنتر ٣، مدينة نصر',
   address: 'Medical Center 3, 3 Abou Dawoud Al Zaheri, 6th District, Nasr City, Cairo 4450415',
   address_ar: 'المركز الطبي ٣، ٣ شارع أبو داود الظاهري، المنطقة السادسة، مدينة نصر، القاهرة',
   phone: '010 5550 0355', whatsapp: '+201055500355', email: 'info@emerald-dentalclinic.com',

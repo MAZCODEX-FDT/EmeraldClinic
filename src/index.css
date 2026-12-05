@@ -2,7 +2,7 @@
 @import "lenis/dist/lenis.css";
 
 @theme {
-  /* Emarled (v4, Dec 2026): saturated emerald, warm beige accent, stone grey, warm ivory ground.
+  /* Emerald (v4, Dec 2026): saturated emerald, warm beige accent, stone grey, warm ivory ground.
      The strategy deck sets the colours as grey, green and beige, no red (the doctor's choice), so the
      accent tokens keep their old names but carry beige: --color-gold = Warm Beige, --color-gold-deep = Taupe for beige-family text on light (5.6:1 on Ivory). */
   --color-deep: #04432F;

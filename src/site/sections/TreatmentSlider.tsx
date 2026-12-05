@@ -36,7 +36,7 @@ export function TreatmentSlider() {
     <section ref={root} className="bg-mist py-24 md:py-32">
       <div className="mx-auto flex max-w-[88rem] flex-col gap-6 px-5 md:flex-row md:items-end md:justify-between md:px-10">
         <h2 className={lang === 'ar' ? 'font-ar-display text-5xl leading-tight text-charcoal md:text-6xl' : 'font-display text-5xl leading-[0.95] tracking-[-0.02em] text-charcoal md:text-6xl'}>
-          <span className="thin block">{L('Our', 'علاجات')}</span><span className="block font-semibold">{L('Treatments', 'Emarled')}</span>
+          <span className="thin block">{L('Our', 'علاجات')}</span><span className="block font-semibold">{L('Treatments', 'إميرالد')}</span>
         </h2>
         <p className="max-w-xs text-sm text-charcoal/60">{L('A complete range of dental care, planned with digital diagnostics and explained before anything begins.', 'كل خدمات الأسنان في مكان واحد، متخططة بتشخيص ديجيتال ومشروحة قبل أي خطوة.')}</p>
         <PillCta to="/book" className="self-start !py-1.5 !ps-5 md:self-auto">{L('Consultation', 'استشارة')}</PillCta>
