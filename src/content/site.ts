@@ -1,8 +1,8 @@
 const en = {
-  brand: { name: 'Emarled', descriptor: 'Dental Clinic' },
+  brand: { name: 'Emerald', descriptor: 'Dental Clinic' },
   nav: { home: 'Home', services: 'Treatments', doctors: 'Doctors', journey: 'Your visit', reviews: 'Patients', contact: 'Contact', blog: 'Journal', book: 'Book a visit', dashboard: 'Clinic login', lang: 'عربي' },
   hero: {
-    eyebrow: 'Emarled Dental Clinic · Medical Center 3, Nasr City',
+    eyebrow: 'Emerald Dental Clinic · Medical Center 3, Nasr City',
     title: 'We try to save your tooth.',
     titleAccent: 'Your plan is written before we begin.',
     sub: 'Honest, gentle dentistry in Nasr City. No rushing, no surprises — just a clear plan, real options and a team that puts your comfort first.',
@@ -70,10 +70,10 @@ const en = {
 export type Content = typeof en
 
 const ar: Content = {
-  brand: { name: 'Emarled', descriptor: 'لطب الأسنان' },
+  brand: { name: 'إميرالد', descriptor: 'لطب الأسنان' },
   nav: { home: 'الرئيسية', services: 'العلاجات', doctors: 'الأطباء', journey: 'زيارتك', reviews: 'آراء المرضى', contact: 'تواصل', blog: 'المدونة', book: 'احجز زيارة', dashboard: 'دخول العيادة', lang: 'EN' },
   hero: {
-    eyebrow: 'Emarled Dental Clinic · ميديكال سنتر ٣، مدينة نصر',
+    eyebrow: 'إميرالد لطب الأسنان · ميديكال سنتر ٣، مدينة نصر',
     title: 'بنحاول نحافظ على سنتك.',
     titleAccent: 'وخطتك مكتوبة قبل ما نبدأ.',
     sub: 'طب أسنان صريح ومريح في مدينة نصر. من غير استعجال ولا مفاجآت — خطة واضحة، اختيارات حقيقية، وفريق راحتك عنده أولًا.',

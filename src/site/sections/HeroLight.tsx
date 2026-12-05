@@ -92,7 +92,7 @@ export function HeroLight() {
                 {a.img ? (
                   <img data-arch-img src={a.img} alt="" className="absolute -top-10 h-32 w-auto lg:-top-14 lg:h-40" />
                 ) : (
-                  <span className="absolute top-12 flex items-center gap-1.5 text-start text-[0.65rem] leading-tight text-stone"><Mark size={16} />{'Emarled'}<br />{L('dental care', 'لطب الأسنان')}</span>
+                  <span className="absolute top-12 flex items-center gap-1.5 text-start text-[0.65rem] leading-tight text-stone"><Mark size={16} />{L('Emerald', 'إميرالد')}<br />{L('dental care', 'لطب الأسنان')}</span>
                 )}
                 {a.stat !== undefined ? (
                   <p className="font-display thin text-6xl text-charcoal" dir="ltr"><CountUp to={a.stat} duration={2} />{a.suffix}</p>
