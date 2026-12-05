@@ -82,7 +82,7 @@ export function Specialists({ compact = false }: { compact?: boolean }) {
             <span className="text-start">
               <span className="block text-sm font-semibold tracking-wide text-charcoal uppercase">{doctorName(cur, lang)}</span>
               <span className="block font-mono text-[0.7rem] text-stone">{role}</span>
-              <span className="block font-mono text-[0.7rem] text-stone">{cur.experience}+ {L('years experience', 'سنة خبرة')}</span>
+              {cur.experience && <span className="block font-mono text-[0.7rem] text-stone">{cur.experience}+ {L('years experience', 'سنة خبرة')}</span>}
             </span>
             <ArrowUpRight className="size-6 text-charcoal transition-transform group-hover:rotate-45 rtl:-scale-x-100" />
           </Link>
@@ -108,7 +108,7 @@ export function DoctorPhotoCard({ d, serviceId }: { d: Doctor; serviceId?: numbe
         <div>
           <p className="text-sm font-semibold tracking-wide text-charcoal uppercase">{doctorName(d, lang)}</p>
           <p className="mt-1 text-xs text-stone">{useRole(d)}</p>
-          <p className="mt-0.5 text-xs text-stone">{d.experience}+ {L('years experience', 'سنة خبرة')}</p>
+          {d.experience && <p className="mt-0.5 text-xs text-stone">{d.experience}+ {L('years experience', 'سنة خبرة')}</p>}
         </div>
         <span className="grid size-11 shrink-0 place-items-center rounded-full bg-deep text-ivory transition-transform group-hover:rotate-45"><ArrowUpRight className="size-4 rtl:-scale-x-100" /></span>
       </div>
