@@ -54,7 +54,7 @@ export function Footer() {
         </div>
         <div className="mt-6 flex flex-col justify-between gap-3 border-t border-ivory/10 pt-6 text-xs text-ivory/50 md:flex-row">
           <p>© {new Date().getFullYear()} Emerald Dental Clinic. {t.footer.rights}</p>
-          <div className="flex gap-6"><Link to="/dashboard" className="hover:text-ivory">{t.nav.dashboard}</Link><span>{t.footer.made}</span></div>
+          <div className="flex gap-6"><Link to="/blog" className="hover:text-ivory">{t.nav.blog}</Link><Link to="/dashboard" className="hover:text-ivory">{t.nav.dashboard}</Link><span>{t.footer.made}</span></div>
         </div>
       </div>
     </footer>

@@ -1,7 +1,7 @@
 // Sidebar adapted from "Sidebar" by @manuarora700 (21st.dev): hover-expanding rail on desktop, drawer on mobile.
 import { useEffect, useMemo, useState } from 'react'
 import { NavLink, Navigate, Outlet, useLocation, useNavigate } from 'react-router-dom'
-import { LayoutGrid, CalendarDays, Users, Inbox, Stethoscope, UserRound, Star, Wallet, Settings, LogOut, Menu, X, Globe, ExternalLink, Search } from 'lucide-react'
+import { LayoutGrid, CalendarDays, Users, Inbox, Stethoscope, UserRound, Star, Newspaper, Wallet, Settings, LogOut, Menu, X, Globe, ExternalLink, Search } from 'lucide-react'
 import { Mark, Logo } from '@/components/brand/Logo'
 import { useLang } from '@/lib/i18n'
 import { useDB, todayISO } from '@/lib/store'
@@ -34,6 +34,7 @@ export default function DashLayout() {
     { to: '/dashboard/services', icon: Stethoscope, label: tr('Services', 'الخدمات') },
     { to: '/dashboard/doctors', icon: UserRound, label: tr('Doctors', 'الأطباء') },
     { to: '/dashboard/reviews', icon: Star, label: tr('Reviews', 'التقييمات') },
+    { to: '/dashboard/blog', icon: Newspaper, label: tr('Blog', 'المدونة') },
     { to: '/dashboard/finance', icon: Wallet, label: tr('Finance', 'الحسابات') },
     { to: '/dashboard/settings', icon: Settings, label: tr('Settings & MazMed', 'الإعدادات و MazMed') },
   ]
