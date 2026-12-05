@@ -149,11 +149,11 @@ export const specializations: Specialization[] = [
 const hours = (days: number[]): Doctor['week_days'] =>
   days.map((d) => ({ day_of_week: d, start_time: '12:00', start_time_type: 'PM', end_time: '10:00', end_time_type: 'PM', branch_id: 1 }))
 
-// Two doctors to start with — names, bios and photos are placeholders until the clinic sends its own.
+// The two partners (strategy deck, 3 Dec 2026). Dr. Mohamed's full name, title, bio and photo are still to come from the centre (MG1).
 export const doctors: Doctor[] = [
   {
-    id: 1, user: { full_name: 'Dr. Youssef Mansour', profile_image: '/img/dr-youssef-cut.webp', status: 1 }, full_name_ar: 'د. يوسف منصور',
-    title: 'Founder · Endodontics, Restorative & Implants', slug: 'youssef-mansour',
+    id: 1, user: { full_name: 'Dr. Youssef Medhat', profile_image: '/img/dr-youssef-cut.webp', status: 1 }, full_name_ar: 'د. يوسف مدحت',
+    title: 'Partner · Endodontics, Restorative & Implants', slug: 'youssef-medhat',
     bio: 'Believes the best tooth is the one you were born with. Leads every treatment-planning meeting and places implants only when saving the tooth is no longer possible.',
     bio_ar: 'مؤمن إن أحسن سنة هي اللي اتولدت بيها. بيقود كل اجتماعات تخطيط العلاج، وبيزرع بس لما الحفاظ على السنة يبقى مش ممكن.',
     experience: '14', specialization_ids: [1, 2, 3], service_ids: [1, 2, 3, 4, 5, 10], languages: ['ar', 'en'],
@@ -161,18 +161,18 @@ export const doctors: Doctor[] = [
     week_days: hours([6, 0, 1, 2, 3]),
   },
   {
-    id: 2, user: { full_name: 'Dr. Nour El-Hady', profile_image: '/img/dr-nour-cut.webp', status: 1 }, full_name_ar: 'د. نور الهادي',
-    title: 'Cosmetic Dentistry, Orthodontics & Children', slug: 'nour-el-hady',
-    bio: 'Designs smiles that look like you on a good day — never like a filter — and turns first visits for children into good memories.',
-    bio_ar: 'بتصمم ابتسامات شبهك في أحلى يوم — مش شبه فلتر — وبتخلي أول زيارة للأطفال ذكرى حلوة.',
-    experience: '9', specialization_ids: [4, 5, 6], service_ids: [1, 2, 6, 7, 8, 9], languages: ['ar', 'en'],
+    id: 2, user: { full_name: 'Dr. Mohamed', profile_image: '', status: 1 }, full_name_ar: 'د. محمد',
+    title: 'Partner · Restorative Dentistry & Family Care', slug: 'mohamed',
+    bio: 'Explains every step before he starts, and makes first visits calm for anxious patients and children.',
+    bio_ar: 'بيشرح كل خطوة قبل ما يبدأ، وبيخلي أول زيارة هادية للي بيخاف وللأطفال.',
+    experience: '', specialization_ids: [2], service_ids: [1, 2, 6, 7, 8, 9], languages: ['ar', 'en'],
     show_on_website: true, accepts_new_patients: true, online_booking: true, sort_order: 2, color: '#1F7A5C', session_gap: 30,
     week_days: hours([0, 1, 2, 3, 4]),
   },
 ]
 
 export const branches: Branch[] = [{
-  id: 1, name: 'Emerald Dental Clinic — Nasr City', name_ar: 'إميرالد لطب الأسنان — مدينة نصر',
+  id: 1, name: 'Emarled Dental Clinic — Medical Center 3, Nasr City', name_ar: 'Emarled Dental Clinic — ميديكال سنتر ٣، مدينة نصر',
   address: 'Medical Center 3, 3 Abou Dawoud Al Zaheri, 6th District, Nasr City, Cairo 4450415',
   address_ar: 'المركز الطبي ٣، ٣ شارع أبو داود الظاهري، المنطقة السادسة، مدينة نصر، القاهرة',
   phone: '010 5550 0355', whatsapp: '+201055500355', email: 'info@emerald-dentalclinic.com',
@@ -314,6 +314,7 @@ export function seed(version: number): DB {
     created_at: new Date(now.getTime() - i * 3.6e6 * 5).toISOString(),
   }))
 
+  // Demo reviews for the dashboard only: none are published, because the plan allows no patient quotes before real reviews with written consent.
   const reviews: Review[] = [
     { name: 'Mona F.', review: 'أول مرة دكتور يشرحلي الخطة كلها ويكتبهالي قبل ما يبدأ. حسيت إني فاهمة وفي أمان.', service_id: 3, doctor_id: 1 },
     { name: 'Omar K.', review: 'They saved a tooth two other clinics told me to pull. Honest, gentle, zero pressure.', service_id: 3, doctor_id: 1 },
@@ -323,7 +324,7 @@ export function seed(version: number): DB {
     { name: 'Hany G.', review: 'On time, spotless, and they actually listen. Best dental visit I have had.', service_id: 1, doctor_id: 1 },
     { name: 'Rania T.', review: 'كنت بخاف من الدكتور جدًا، هنا راحتي كانت أولوية بجد.', service_id: 2, doctor_id: 2 },
     { name: 'Ziad A.', review: 'Aligner check-ins are quick and the progress photos keep me motivated.', service_id: 8, doctor_id: 2 },
-  ].map((x, i) => ({ id: i + 1, patient_id: null, name: x.name, doctor_id: x.doctor_id, service_id: x.service_id, rating: i === 6 ? 4 : 5, review: x.review, is_published: i !== 7, reply: null, created_at: dayOffset(-3 - i * 6) }))
+  ].map((x, i) => ({ id: i + 1, patient_id: null, name: x.name, doctor_id: x.doctor_id, service_id: x.service_id, rating: i === 6 ? 4 : 5, review: x.review, is_published: false, reply: null, created_at: dayOffset(-3 - i * 6) }))
 
   return {
     version, categories, services, specializations, doctors, branches, resources, faqs,

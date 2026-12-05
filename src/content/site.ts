@@ -1,8 +1,8 @@
 const en = {
-  brand: { name: 'Emerald', descriptor: 'Dental Clinic' },
+  brand: { name: 'Emarled', descriptor: 'Dental Clinic' },
   nav: { home: 'Home', services: 'Treatments', doctors: 'Doctors', journey: 'Your visit', reviews: 'Patients', contact: 'Contact', book: 'Book a visit', dashboard: 'Clinic login', lang: 'عربي' },
   hero: {
-    eyebrow: 'Emerald Dental Clinic · Nasr City',
+    eyebrow: 'Emarled Dental Clinic · Medical Center 3, Nasr City',
     title: 'We try to save your tooth.',
     titleAccent: 'Your plan is written before we begin.',
     sub: 'Honest, gentle dentistry in Nasr City. No rushing, no surprises — just a clear plan, real options and a team that puts your comfort first.',
@@ -40,8 +40,7 @@ const en = {
   stats: [
     { v: 100, s: '%', l: 'of plans written before treatment starts' },
     { v: 10, s: '', l: 'treatments under one roof' },
-    { v: 4, s: '', l: 'doctors, each in their own speciality' },
-    { v: 3, s: '', l: 'treatment chairs — we never overbook' },
+    { v: 2, s: '', l: 'doctors who explain before they treat' },
   ],
   doctors: { eyebrow: 'The team', title: 'Doctors who explain before they treat.', years: 'years of practice', book: 'Book with', placeholder: 'Photo coming soon' },
   reviews: { eyebrow: 'Patients', title: 'Kind words from real visits.' },
@@ -51,7 +50,7 @@ const en = {
       { q: 'Will you tell me the cost before treatment?', a: 'Yes. Every plan is written with its estimated cost before we begin, and it never changes without your agreement.' },
       { q: 'Do you always recommend implants?', a: 'No. We try to save your tooth first. An implant is only planned when keeping the tooth is genuinely not possible.' },
       { q: 'I am anxious about dentists. Can you help?', a: 'Tell us when you book. We plan longer appointments, explain each step and stop whenever you raise your hand.' },
-      { q: 'Do you treat children?', a: 'Yes — gentle first visits, fissure sealants, fluoride and orthodontic assessment with Dr. Laila.' },
+      { q: 'Do you treat children?', a: 'Yes — gentle first visits, fissure sealants, fluoride and orthodontic assessment.' },
       { q: 'What are your working hours?', a: 'Saturday to Thursday, 12 PM to 10 PM. Friday we rest.' },
     ],
   },
@@ -71,10 +70,10 @@ const en = {
 export type Content = typeof en
 
 const ar: Content = {
-  brand: { name: 'إميرالد', descriptor: 'لطب الأسنان' },
+  brand: { name: 'Emarled', descriptor: 'لطب الأسنان' },
   nav: { home: 'الرئيسية', services: 'العلاجات', doctors: 'الأطباء', journey: 'زيارتك', reviews: 'آراء المرضى', contact: 'تواصل', book: 'احجز زيارة', dashboard: 'دخول العيادة', lang: 'EN' },
   hero: {
-    eyebrow: 'إميرالد لطب الأسنان · مدينة نصر',
+    eyebrow: 'Emarled Dental Clinic · ميديكال سنتر ٣، مدينة نصر',
     title: 'بنحاول نحافظ على سنتك.',
     titleAccent: 'وخطتك مكتوبة قبل ما نبدأ.',
     sub: 'طب أسنان صريح ومريح في مدينة نصر. من غير استعجال ولا مفاجآت — خطة واضحة، اختيارات حقيقية، وفريق راحتك عنده أولًا.',
@@ -112,8 +111,7 @@ const ar: Content = {
   stats: [
     { v: 100, s: '٪', l: 'من الخطط مكتوبة قبل بداية العلاج' },
     { v: 10, s: '', l: 'علاجات في مكان واحد' },
-    { v: 4, s: '', l: 'دكاترة، كل واحد في تخصصه' },
-    { v: 3, s: '', l: 'كراسي علاج — ومبنزحمش المواعيد' },
+    { v: 2, s: '', l: 'دكاترة بيشرحوا قبل ما يعالجوا' },
   ],
   doctors: { eyebrow: 'الفريق', title: 'دكاترة بيشرحوا قبل ما يعالجوا.', years: 'سنة خبرة', book: 'احجز مع', placeholder: 'الصورة قريبًا' },
   reviews: { eyebrow: 'المرضى', title: 'كلام طيب من زيارات حقيقية.' },
@@ -123,7 +121,7 @@ const ar: Content = {
       { q: 'هتقولولي التكلفة قبل العلاج؟', a: 'أيوه. كل خطة مكتوب فيها التكلفة التقديرية قبل ما نبدأ، ومبتتغيرش غير بموافقتك.' },
       { q: 'هل دايمًا بتنصحوا بالزراعة؟', a: 'لأ. بنحاول نحافظ على سنتك الأول. الزراعة بنخطط لها بس لما الحفاظ على السنة يبقى مش ممكن فعلًا.' },
       { q: 'أنا بخاف من دكتور الأسنان. تقدروا تساعدوني؟', a: 'قولنا وانت بتحجز. بنخلي الميعاد أطول، ونشرح كل خطوة، ونوقف أول ما ترفع إيدك.' },
-      { q: 'بتعالجوا أطفال؟', a: 'أيوه — زيارات أولى لطيفة، سد شقوق، فلورايد، وتقييم تقويم مع د. ليلى.' },
+      { q: 'بتعالجوا أطفال؟', a: 'أيوه — زيارات أولى لطيفة، سد شقوق، فلورايد، وتقييم تقويم.' },
       { q: 'مواعيد العيادة إيه؟', a: 'من السبت للخميس، من ١٢ الظهر لـ ١٠ بالليل. الجمعة إجازة.' },
     ],
   },

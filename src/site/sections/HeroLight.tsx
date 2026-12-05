@@ -41,7 +41,7 @@ export function HeroLight() {
 
   const arches: { img?: string; title?: string; sub: string; stat?: number; suffix?: string; to?: string }[] = [
     { img: '/img/aligner-cut.webp', title: L('Clear Aligners', 'التقويم الشفاف'), sub: L('Straighter, quietly', 'تقويم مش باين'), to: '/treatments/clear-aligners' },
-    { stat: 4, title: '', sub: L('Specialist doctors', 'دكاترة متخصصين') },
+    { stat: 2, title: '', sub: L('Doctors, by name', 'دكاترة بالاسم') },
     { img: '/img/implant-cut.webp', title: L('Dental Implants', 'زراعة الأسنان'), sub: L('Only when needed', 'بس لما يكون لازم'), to: '/treatments/dental-implants' },
     { stat: 100, suffix: '%', title: '', sub: L('Plans written first', 'خطط مكتوبة الأول') },
     { img: '/img/tooth-cut.webp', title: L('Root Canal', 'علاج العصب'), sub: L('Keep your own tooth', 'حافظ على سنتك'), to: '/treatments/root-canal' },
@@ -52,7 +52,7 @@ export function HeroLight() {
       <div className="relative isolate overflow-hidden jewel-bg rounded-[2rem] md:rounded-[2.75rem] lg:min-h-[calc(100svh-2rem)]">
         {wide && !prefersReducedMotion() && (
           <div className="absolute inset-0 -z-10 opacity-25 mix-blend-soft-light">
-            <Silk color="#0B7A57" sheenColor="#E6CF9E" speed={1.6} scale={1.25} noiseIntensity={0.6} rotation={0.4} />
+            <Silk color="#0B7A57" sheenColor="#E9DCC3" speed={1.6} scale={1.25} noiseIntensity={0.6} rotation={0.4} />
           </div>
         )}
 
@@ -70,7 +70,7 @@ export function HeroLight() {
             </h1>
             <div className="hidden max-w-[17rem] pt-4 lg:block">
               <div data-fade className="flex flex-wrap gap-2">
-                {[L('Microscope endo', 'عصب بالميكروسكوب'), L('Written plans', 'خطط مكتوبة')].map((p) => (
+                {[L('Comfort first', 'راحتك أولًا'), L('Written plans', 'خطط مكتوبة')].map((p) => (
                   <span key={p} className="rounded-full border border-gold/50 bg-ivory/10 px-4 py-2 text-xs text-ivory backdrop-blur-sm">{p}</span>
                 ))}
               </div>
@@ -92,7 +92,7 @@ export function HeroLight() {
                 {a.img ? (
                   <img data-arch-img src={a.img} alt="" className="absolute -top-10 h-32 w-auto lg:-top-14 lg:h-40" />
                 ) : (
-                  <span className="absolute top-12 flex items-center gap-1.5 text-start text-[0.65rem] leading-tight text-stone"><Mark size={16} />{L('Emerald', 'إميرالد')}<br />{L('dental care', 'لطب الأسنان')}</span>
+                  <span className="absolute top-12 flex items-center gap-1.5 text-start text-[0.65rem] leading-tight text-stone"><Mark size={16} />{'Emarled'}<br />{L('dental care', 'لطب الأسنان')}</span>
                 )}
                 {a.stat !== undefined ? (
                   <p className="font-display thin text-6xl text-charcoal" dir="ltr"><CountUp to={a.stat} duration={2} />{a.suffix}</p>
