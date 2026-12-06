@@ -23,7 +23,7 @@ export default function Login() {
           <Mark size={120} tone="dark" />
           <p className="font-display mt-10 max-w-md text-4xl leading-tight font-semibold">{tr('Every plan, every chair, every smile — in one place.', 'كل خطة، كل كرسي، كل ابتسامة — في مكان واحد.')}</p>
         </div>
-        <p className="relative text-xs text-ivory/50">Emarled Clinic OS · MAZCODEX</p>
+        <p className="relative text-xs text-ivory/50">Emerald Clinic OS · MAZCODEX</p>
       </div>
       <div className="flex flex-col bg-ivory p-6 md:p-12">
         <div className="flex items-center justify-between">
