@@ -56,9 +56,9 @@ export function HeroLight() {
           </div>
         )}
 
-        {/* portrait */}
-        <div data-portrait className="pointer-events-none relative mx-auto mt-[19rem] h-[24rem] w-[19rem] sm:mt-[21rem] lg:absolute lg:inset-x-0 lg:top-[7%] lg:mt-0 lg:h-[78%] lg:w-[34rem]">
-          <img src="/img/hero-cut.webp" alt="" className="fade-b h-full w-full object-contain object-bottom" />
+        {/* both doctors (cut-out from the approved poster; swap for the real photo when it arrives) */}
+        <div data-portrait className={`pointer-events-none relative mx-auto mt-[17rem] h-[26rem] w-[21.5rem] sm:mt-[19rem] lg:absolute lg:inset-x-0 lg:top-[9%] lg:mt-0 lg:h-[80%] lg:w-[34rem] ${lang === 'ar' ? 'lg:-translate-x-[5rem]' : 'lg:translate-x-[5rem]'}`}>
+          <img src="/img/doctors-cut.webp" alt={L('The clinic’s two doctors', 'دكاترة العيادة')} className="fade-b h-full w-full object-contain object-bottom" />
         </div>
 
         <div className="absolute inset-x-0 top-0 mx-auto max-w-[88rem] px-5 pt-28 md:px-10 lg:pt-[18vh]">
