@@ -40,11 +40,11 @@ export default function Finance() {
           <div className="mt-4 h-64" dir="ltr">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data.weeks} margin={{ left: -10 }}>
-                <CartesianGrid stroke="#0E4D3C" strokeOpacity={0.06} vertical={false} />
-                <XAxis dataKey="w" tick={{ fontSize: 11, fill: '#8C8F8D' }} axisLine={false} tickLine={false} />
-                <YAxis tick={{ fontSize: 11, fill: '#8C8F8D' }} axisLine={false} tickLine={false} tickFormatter={(v) => `${Math.round(v / 1000)}K`} />
+                <CartesianGrid stroke="#04432F" strokeOpacity={0.06} vertical={false} />
+                <XAxis dataKey="w" tick={{ fontSize: 11, fill: '#686F6A' }} axisLine={false} tickLine={false} />
+                <YAxis tick={{ fontSize: 11, fill: '#686F6A' }} axisLine={false} tickLine={false} tickFormatter={(v) => `${Math.round(v / 1000)}K`} />
                 <Tooltip formatter={(v) => money(Number(v), lang)} contentStyle={{ borderRadius: 12, fontSize: 12 }} cursor={{ fill: 'rgba(191,227,211,.3)' }} />
-                <Bar dataKey="v" fill="#0E4D3C" radius={[8, 8, 0, 0]} barSize={28} />
+                <Bar dataKey="v" fill="#04432F" radius={[8, 8, 0, 0]} barSize={28} />
               </BarChart>
             </ResponsiveContainer>
           </div>

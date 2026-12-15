@@ -144,35 +144,36 @@ export const specializations: Specialization[] = [
   { id: 4, name: 'Cosmetic Dentistry', name_ar: 'تجميل الأسنان' },
   { id: 5, name: 'Orthodontics', name_ar: 'تقويم الأسنان' },
   { id: 6, name: 'Pediatric Dentistry', name_ar: 'أسنان الأطفال' },
+  { id: 7, name: 'Prosthodontics', name_ar: 'التركيبات' },
 ]
 
 const hours = (days: number[]): Doctor['week_days'] =>
   days.map((d) => ({ day_of_week: d, start_time: '12:00', start_time_type: 'PM', end_time: '10:00', end_time_type: 'PM', branch_id: 1 }))
 
-// The two partners (strategy deck, 3 Dec 2026). Dr. Mohamed's full name, title, bio and photo are still to come from the centre (MG1).
+// The two partners (strategy deck, 3 Dec 2026; titles as on the approved business cards, Dec 2026). Dr. Mohamed Nada's bio and photo are still to come from the centre (MG1).
 export const doctors: Doctor[] = [
   {
     id: 1, user: { full_name: 'Dr. Youssef Medhat', profile_image: '/img/dr-youssef-cut.webp', status: 1 }, full_name_ar: 'د. يوسف مدحت',
-    title: 'Partner · Endodontics, Restorative & Implants', slug: 'youssef-medhat',
-    bio: 'Believes the best tooth is the one you were born with. Leads every treatment-planning meeting and places implants only when saving the tooth is no longer possible.',
-    bio_ar: 'مؤمن إن أحسن سنة هي اللي اتولدت بيها. بيقود كل اجتماعات تخطيط العلاج، وبيزرع بس لما الحفاظ على السنة يبقى مش ممكن.',
-    experience: '14', specialization_ids: [1, 2, 3], service_ids: [1, 2, 3, 4, 5, 10], languages: ['ar', 'en'],
-    show_on_website: true, accepts_new_patients: true, online_booking: true, sort_order: 1, color: '#0E4D3C', session_gap: 30,
+    title: 'Dentist · Root Canal & Restorative', slug: 'youssef-medhat',
+    bio: 'Believes the best tooth is the one you were born with. Leads every treatment-planning meeting and saves teeth with root canal and restorative care before anything else is discussed.',
+    bio_ar: 'مؤمن إن أحسن سنة هي اللي اتولدت بيها. بيقود كل اجتماعات تخطيط العلاج، وبيحافظ على السنة بعلاج العصب والترميم قبل أي كلام تاني.',
+    experience: '14', specialization_ids: [1, 2], service_ids: [1, 2, 3, 4, 10], languages: ['ar', 'en'],
+    show_on_website: true, accepts_new_patients: true, online_booking: true, sort_order: 1, color: '#04432F', session_gap: 30,
     week_days: hours([6, 0, 1, 2, 3]),
   },
   {
-    id: 2, user: { full_name: 'Dr. Mohamed', profile_image: '', status: 1 }, full_name_ar: 'د. محمد',
-    title: 'Partner · Restorative Dentistry & Family Care', slug: 'mohamed',
-    bio: 'Explains every step before he starts, and makes first visits calm for anxious patients and children.',
-    bio_ar: 'بيشرح كل خطوة قبل ما يبدأ، وبيخلي أول زيارة هادية للي بيخاف وللأطفال.',
-    experience: '', specialization_ids: [2], service_ids: [1, 2, 6, 7, 8, 9], languages: ['ar', 'en'],
-    show_on_website: true, accepts_new_patients: true, online_booking: true, sort_order: 2, color: '#1F7A5C', session_gap: 30,
+    id: 2, user: { full_name: 'Dr. Mohamed Nada', profile_image: '', status: 1 }, full_name_ar: 'د. محمد ندا',
+    title: 'Dentist · Implants & Prosthodontics', slug: 'mohamed-nada',
+    bio: 'Explains every step before he starts. Plans implants, crowns and bridges only when a tooth cannot be saved, and makes first visits calm for anxious patients.',
+    bio_ar: 'بيشرح كل خطوة قبل ما يبدأ. بيخطط للزراعة والتيجان والكباري بس لما السنة مينفعش تتنقذ، وبيخلي أول زيارة هادية للي بيخاف.',
+    experience: '', specialization_ids: [3, 7], service_ids: [1, 4, 5, 6, 7, 8, 9], languages: ['ar', 'en'],
+    show_on_website: true, accepts_new_patients: true, online_booking: true, sort_order: 2, color: '#007F58', session_gap: 30,
     week_days: hours([0, 1, 2, 3, 4]),
   },
 ]
 
 export const branches: Branch[] = [{
-  id: 1, name: 'Emerald Dental Clinic — Medical Center 3, Nasr City', name_ar: 'إميرالد لطب الأسنان — ميديكال سنتر ٣، مدينة نصر',
+  id: 1, name: 'Emarled Dental Clinic — Medical Center 3, Nasr City', name_ar: 'Emarled لطب الأسنان — ميديكال سنتر ٣، مدينة نصر',
   address: 'Medical Center 3, 3 Abou Dawoud Al Zaheri, 6th District, Nasr City, Cairo 4450415',
   address_ar: 'المركز الطبي ٣، ٣ شارع أبو داود الظاهري، المنطقة السادسة، مدينة نصر، القاهرة',
   phone: '010 5550 0355', whatsapp: '+201055500355', email: 'info@emerald-dentalclinic.com',

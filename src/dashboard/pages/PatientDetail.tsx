@@ -123,7 +123,7 @@ export default function PatientDetail() {
             <div className="relative mx-auto mt-2 max-w-[440px]">
               <DentalArch width={420} className="w-full" selected={tooth} onSelect={(t) => setTooth(tooth === t.fdi ? null : t.fdi)}
                 fill={(t) => toothLook(chart, t.fdi).fill} stroke={(t) => toothLook(chart, t.fdi).stroke}
-                marker={(t) => { const l = toothLook(chart, t.fdi); return l.missing ? <path d="M-6 -6L6 6M6 -6L-6 6" stroke="#8C8F8D" strokeWidth={1.6} strokeLinecap="round" /> : l.planned || plannedTeeth.has(t.fdi) ? <circle r={3.2} fill="#BFE3D3" stroke="#0E4D3C" strokeWidth={1} /> : null }} />
+                marker={(t) => { const l = toothLook(chart, t.fdi); return l.missing ? <path d="M-6 -6L6 6M6 -6L-6 6" stroke="#686F6A" strokeWidth={1.6} strokeLinecap="round" /> : l.planned || plannedTeeth.has(t.fdi) ? <circle r={3.2} fill="#BFE3D3" stroke="#04432F" strokeWidth={1} /> : null }} />
               <div className="pointer-events-none absolute inset-0 flex items-center justify-between px-[30%] text-[0.65rem] tracking-widest text-stone uppercase" dir="ltr"><span>R</span><span>L</span></div>
             </div>
             <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1.5 text-[0.7rem] text-charcoal/80">

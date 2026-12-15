@@ -14,7 +14,7 @@ export function PageHero({ eyebrow, title, sub, children, image }: { eyebrow: st
           <Mark size={420} className="pointer-events-none absolute -end-20 -bottom-24" opacity={0.1} />
         )}
         <div className="relative mx-auto max-w-[88rem]">
-          <p className="eyebrow text-gold">{eyebrow}</p>
+          <p className="eyebrow text-beige">{eyebrow}</p>
           <h1 className={`${lang === 'ar' ? 'font-ar-display leading-[1.15]' : 'font-display leading-[1] tracking-[-0.03em]'} thin mt-5 max-w-4xl text-5xl text-ivory md:text-7xl`}>
             <BlurText key={lang + title} text={title} animateBy="words" delay={70} trigger="load" className="justify-start" />
           </h1>

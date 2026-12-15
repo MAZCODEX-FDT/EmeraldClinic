@@ -220,7 +220,7 @@ export default function Book() {
                     <label data-anim className="block text-sm font-medium text-deep md:col-span-2">{L('Anything we should know?', 'ملاحظات للطبيب')}
                       <textarea rows={2} maxLength={1000} value={f.notes} onChange={(e) => setF({ ...f, notes: e.target.value })} className={input + ' resize-none'} /></label>
                     <label data-anim className="flex items-start gap-3 text-sm text-charcoal md:col-span-2">
-                      <input type="checkbox" checked={f.create_account} onChange={(e) => setF({ ...f, create_account: e.target.checked })} className="mt-0.5 size-4 accent-[#0E4D3C]" />
+                      <input type="checkbox" checked={f.create_account} onChange={(e) => setF({ ...f, create_account: e.target.checked })} className="mt-0.5 size-4 accent-[#04432F]" />
                       {L('Create my patient account to see my visits, prescriptions and invoices', 'أنشئ حسابي كمريض لأرى زياراتي وروشتاتي وفواتيري')}
                     </label>
                     {f.create_account && (
@@ -228,7 +228,7 @@ export default function Book() {
                         <input type="password" minLength={8} maxLength={100} autoComplete="new-password" value={f.password} onChange={(e) => setF({ ...f, password: e.target.value })} className={input} /></label>
                     )}
                     <label data-anim className="flex items-start gap-3 text-sm text-charcoal md:col-span-2">
-                      <input type="checkbox" required checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} className="mt-0.5 size-4 accent-[#0E4D3C]" />
+                      <input type="checkbox" required checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} className="mt-0.5 size-4 accent-[#04432F]" />
                       {L('I agree that the clinic may contact me about this appointment.', 'أوافق على أن تتواصل معي العيادة بخصوص هذا الموعد.')} <span className="text-emerald">*</span>
                     </label>
                   </div>

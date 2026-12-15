@@ -2,16 +2,15 @@
 @import "lenis/dist/lenis.css";
 
 @theme {
-  /* Emerald (v4, Dec 2026): saturated emerald, warm beige accent, stone grey, warm ivory ground.
-     The strategy deck sets the colours as grey, green and beige, no red (the doctor's choice), so the
-     accent tokens keep their old names but carry beige: --color-gold = Warm Beige, --color-gold-deep = Taupe for beige-family text on light (5.6:1 on Ivory). */
+  /* Emarled final palette (brand guidelines v18, Dec 2026): grey, green and beige only, no gold, no red.
+     Emerald Deep, Emerald, Ivory, Warm Beige, Taupe (beige-family text on light, 5.6:1 on Ivory),
+     Bright Jade (dark backgrounds only), Stone and Charcoal. deeper/glow/mist/cloud are tints of these for gradients and panels. */
   --color-deep: #04432F;
   --color-deeper: #022A1E;
   --color-emerald: #007F58;
   --color-jade: #6FE3B4;
   --color-beige: #E9DCC3;
-  --color-gold: #E9DCC3;
-  --color-gold-deep: #6F6250;
+  --color-taupe: #6F6250;
   --color-stone: #686F6A;
   --color-charcoal: #17201D;
   --color-ivory: #FBF8F1;
@@ -19,10 +18,12 @@
   --color-mist: #E3F2E9;
   --color-cloud: #F4EFE4;
 
-  --font-display: "Outfit", "Almarai", system-ui, sans-serif;
-  --font-sans: "Inter", "Tajawal", system-ui, sans-serif;
-  --font-ar-display: "Almarai", system-ui, sans-serif;
-  --font-ar: "Tajawal", system-ui, sans-serif;
+  /* Typography (guidelines 04): Nunito for headings, Inter for text; Arabic headings in Milligram
+     (paid licence pending, Noto Kufi Arabic stands in), Arabic text in Almarai. */
+  --font-display: "Nunito", "Noto Kufi Arabic", system-ui, sans-serif;
+  --font-sans: "Inter", "Almarai", system-ui, sans-serif;
+  --font-ar-display: "Milligram", "Noto Kufi Arabic", "Almarai", system-ui, sans-serif;
+  --font-ar: "Almarai", system-ui, sans-serif;
 
   --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -76,9 +77,9 @@
 
 @utility card-dash {
   background: white;
-  border: 1px solid rgb(14 77 60 / 0.08);
+  border: 1px solid rgb(4 67 47 / 0.08);
   border-radius: 1.25rem;
-  box-shadow: 0 1px 0 rgb(14 77 60 / 0.04), 0 12px 32px -18px rgb(14 77 60 / 0.25);
+  box-shadow: 0 1px 0 rgb(4 67 47 / 0.04), 0 12px 32px -18px rgb(4 67 47 / 0.25);
 }
 
 html[dir="rtl"] .eyebrow { letter-spacing: 0; font-size: 0.85rem; }

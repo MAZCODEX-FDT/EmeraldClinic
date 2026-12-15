@@ -36,8 +36,8 @@ export function HeroLight() {
   }, { scope: root, dependencies: [lang], revertOnUpdate: true })
 
   const lines = lang === 'ar'
-    ? [{ t: 'بنحاول', c: 'text-gold' }, { t: 'نحافظ على', c: 'text-ivory' }, { t: 'سنتك.', c: 'text-ivory' }]
-    : [{ t: 'WE TRY TO', c: 'text-gold' }, { t: 'SAVE YOUR', c: 'text-ivory' }, { t: 'TOOTH.', c: 'text-ivory' }]
+    ? [{ t: 'بنحاول', c: 'text-beige' }, { t: 'نحافظ على', c: 'text-ivory' }, { t: 'سنتك.', c: 'text-ivory' }]
+    : [{ t: 'WE TRY TO', c: 'text-beige' }, { t: 'SAVE YOUR', c: 'text-ivory' }, { t: 'TOOTH.', c: 'text-ivory' }]
 
   const arches: { img?: string; title?: string; sub: string; stat?: number; suffix?: string; to?: string }[] = [
     { img: '/img/aligner-cut.webp', title: L('Clear Aligners', 'التقويم الشفاف'), sub: L('Straighter, quietly', 'تقويم مش باين'), to: '/treatments/clear-aligners' },
@@ -52,7 +52,7 @@ export function HeroLight() {
       <div className="relative isolate overflow-hidden jewel-bg rounded-[2rem] md:rounded-[2.75rem] lg:min-h-[calc(100svh-2rem)]">
         {wide && !prefersReducedMotion() && (
           <div className="absolute inset-0 -z-10 opacity-25 mix-blend-soft-light">
-            <Silk color="#0B7A57" sheenColor="#E9DCC3" speed={1.6} scale={1.25} noiseIntensity={0.6} rotation={0.4} />
+            <Silk color="#007F58" sheenColor="#E9DCC3" speed={1.6} scale={1.25} noiseIntensity={0.6} rotation={0.4} />
           </div>
         )}
 
@@ -71,7 +71,7 @@ export function HeroLight() {
             <div className="hidden max-w-[17rem] pt-4 lg:block">
               <div data-fade className="flex flex-wrap gap-2">
                 {[L('Comfort first', 'راحتك أولًا'), L('Written plans', 'خطط مكتوبة')].map((p) => (
-                  <span key={p} className="rounded-full border border-gold/50 bg-ivory/10 px-4 py-2 text-xs text-ivory backdrop-blur-sm">{p}</span>
+                  <span key={p} className="rounded-full border border-beige/50 bg-ivory/10 px-4 py-2 text-xs text-ivory backdrop-blur-sm">{p}</span>
                 ))}
               </div>
               <p data-fade className="mt-5 text-[0.82rem] leading-relaxed text-ivory/80">
@@ -92,7 +92,7 @@ export function HeroLight() {
                 {a.img ? (
                   <img data-arch-img src={a.img} alt="" className="absolute -top-10 h-32 w-auto lg:-top-14 lg:h-40" />
                 ) : (
-                  <span className="absolute top-12 flex items-center gap-1.5 text-start text-[0.65rem] leading-tight text-stone"><Mark size={16} />{L('Emerald', 'إميرالد')}<br />{L('dental care', 'لطب الأسنان')}</span>
+                  <span className="absolute top-12 flex items-center gap-1.5 text-start text-[0.65rem] leading-tight text-stone"><Mark size={16} />{L('Emarled', 'Emarled')}<br />{L('dental care', 'لطب الأسنان')}</span>
                 )}
                 {a.stat !== undefined ? (
                   <p className="font-display thin text-6xl text-charcoal" dir="ltr"><CountUp to={a.stat} duration={2} />{a.suffix}</p>

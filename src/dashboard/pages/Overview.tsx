@@ -89,12 +89,12 @@ export default function Overview() {
           <div className="mt-4 h-64" dir="ltr">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={data.visits} margin={{ left: -20, right: 8, top: 8 }}>
-                <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stopColor="#1F7A5C" stopOpacity={0.35} /><stop offset="100%" stopColor="#1F7A5C" stopOpacity={0} /></linearGradient></defs>
-                <CartesianGrid stroke="#0E4D3C" strokeOpacity={0.06} vertical={false} />
-                <XAxis dataKey="d" tick={{ fontSize: 11, fill: '#8C8F8D' }} axisLine={false} tickLine={false} interval={1} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#8C8F8D' }} axisLine={false} tickLine={false} />
+                <defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stopColor="#007F58" stopOpacity={0.35} /><stop offset="100%" stopColor="#007F58" stopOpacity={0} /></linearGradient></defs>
+                <CartesianGrid stroke="#04432F" strokeOpacity={0.06} vertical={false} />
+                <XAxis dataKey="d" tick={{ fontSize: 11, fill: '#686F6A' }} axisLine={false} tickLine={false} interval={1} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#686F6A' }} axisLine={false} tickLine={false} />
                 <Tooltip contentStyle={{ borderRadius: 12, border: '1px solid rgba(14,77,60,.1)', fontSize: 12 }} />
-                <Area type="monotone" dataKey="v" name={tr('Visits', 'زيارات')} stroke="#0E4D3C" strokeWidth={2.5} fill="url(#g1)" />
+                <Area type="monotone" dataKey="v" name={tr('Visits', 'زيارات')} stroke="#04432F" strokeWidth={2.5} fill="url(#g1)" />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -105,9 +105,9 @@ export default function Overview() {
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={data.byService} layout="vertical" margin={{ left: 10, right: 16 }}>
                 <XAxis type="number" hide />
-                <YAxis type="category" dataKey="n" width={120} tick={{ fontSize: 11, fill: '#2B2F2E' }} axisLine={false} tickLine={false} />
+                <YAxis type="category" dataKey="n" width={120} tick={{ fontSize: 11, fill: '#17201D' }} axisLine={false} tickLine={false} />
                 <Tooltip formatter={(v) => money(Number(v), lang)} contentStyle={{ borderRadius: 12, fontSize: 12 }} cursor={{ fill: 'rgba(191,227,211,.3)' }} />
-                <Bar dataKey="v" fill="#1F7A5C" radius={[0, 8, 8, 0]} barSize={14} />
+                <Bar dataKey="v" fill="#007F58" radius={[0, 8, 8, 0]} barSize={14} />
               </BarChart>
             </ResponsiveContainer>
           </div>

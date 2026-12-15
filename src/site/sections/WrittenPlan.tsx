@@ -21,7 +21,7 @@ export function WrittenPlan() {
     { tooth: 0, s: row('checkup'), visits: lang === 'ar' ? '١' : '1' },
   ].filter((r): r is { tooth: number; s: NonNullable<typeof r.s>; visits: string } => !!r.s)
   const total = rows.reduce((a, r) => a + r.s.charges, 0)
-  const marked: Record<number, string> = { 36: '#1F7A5C', 25: '#BFE3D3' }
+  const marked: Record<number, string> = { 36: '#007F58', 25: '#BFE3D3' }
 
   return (
     <section className="bg-white">
@@ -40,7 +40,7 @@ export function WrittenPlan() {
           <div className="relative flex flex-col">
             <p className="eyebrow text-emerald">{t.plan.sample}</p>
             <p className="font-display mt-2 text-2xl font-semibold text-deep">{t.plan.patient}: {lang === 'ar' ? 'أ. م.' : 'A. M.'}</p>
-            <div className="mt-4 flex-1"><DentalArch width={300} className="mx-auto w-full max-w-[260px]" showNumbers={false} fill={(g) => marked[g.fdi] ?? '#FFFFFF'} stroke={(g) => (marked[g.fdi] ? '#0E4D3C' : '#BFE3D3')} /></div>
+            <div className="mt-4 flex-1"><DentalArch width={300} className="mx-auto w-full max-w-[260px]" showNumbers={false} fill={(g) => marked[g.fdi] ?? '#FFFFFF'} stroke={(g) => (marked[g.fdi] ? '#04432F' : '#BFE3D3')} /></div>
           </div>
           <div className="relative flex flex-col">
             <table className="w-full text-sm">

@@ -23,7 +23,7 @@ export default function DoctorsAdmin() {
   const patch = (id: number, p: Partial<Doctor>) => db.set((x) => { const y = x.doctors.find((z) => z.id === id); if (y) Object.assign(y, p) })
   const blank = (): Doctor => ({
     id: nextId(doctors), user: { full_name: '', profile_image: null, status: 1 }, full_name_ar: '', title: '', slug: '', bio: '', bio_ar: '', experience: '', specialization_ids: [], service_ids: [], languages: ['ar', 'en'],
-    show_on_website: false, accepts_new_patients: true, online_booking: true, sort_order: doctors.length + 1, color: '#1F7A5C', session_gap: 30, week_days: [],
+    show_on_website: false, accepts_new_patients: true, online_booking: true, sort_order: doctors.length + 1, color: '#007F58', session_gap: 30, week_days: [],
   })
   const toggleList = (k: 'service_ids' | 'specialization_ids', id: number) => edit && setEdit({ ...edit, [k]: edit[k].includes(id) ? edit[k].filter((x) => x !== id) : [...edit[k], id] })
   const dayOf = (n: number) => edit?.week_days.find((w) => w.day_of_week === n)
@@ -39,7 +39,7 @@ export default function DoctorsAdmin() {
           return (
             <Card key={d.id}>
               <div className="flex items-start gap-4">
-                {d.user.profile_image ? <img src={d.user.profile_image} alt="" className="size-16 shrink-0 rounded-2xl bg-mist object-cover object-top" /> : <span className="font-display grid size-16 shrink-0 place-items-center rounded-2xl text-xl text-ivory" style={{ background: `linear-gradient(160deg, ${d.color}, #093629)` }}>{initials(d.user.full_name)}</span>}
+                {d.user.profile_image ? <img src={d.user.profile_image} alt="" className="size-16 shrink-0 rounded-2xl bg-mist object-cover object-top" /> : <span className="font-display grid size-16 shrink-0 place-items-center rounded-2xl text-xl text-ivory" style={{ background: `linear-gradient(160deg, ${d.color}, #022A1E)` }}>{initials(d.user.full_name)}</span>}
                 <div className="min-w-0 flex-1">
                   <div className="flex items-start justify-between gap-2">
                     <div><p className="font-display text-lg font-semibold text-deep">{doctorName(d, lang) || '—'}</p><p className="text-sm text-stone">{d.specialization_ids.map((id) => specs.find((s) => s.id === id)).filter(Boolean).map((s) => loc(s!, 'name', lang)).join(' · ')}</p></div>
@@ -73,7 +73,7 @@ export default function DoctorsAdmin() {
               <Field label={tr('Years of experience', 'سنين الخبرة')}><input className={inputCls} value={edit.experience} onChange={(e) => setEdit({ ...edit, experience: e.target.value })} /></Field>
               <Field label={tr('Session gap (min)', 'مدة الموعد (دقيقة)')}><select className={inputCls} value={edit.session_gap} onChange={(e) => setEdit({ ...edit, session_gap: Number(e.target.value) })}>{[15, 20, 30, 45, 60].map((n) => <option key={n}>{n}</option>)}</select></Field>
               <Field label={tr('Calendar colour', 'لون الجدول')}>
-                <div className="flex gap-1.5 pt-1">{['#0E4D3C', '#1F7A5C', '#125A47', '#2B2F2E'].map((c) => <button key={c} onClick={() => setEdit({ ...edit, color: c })} className={`size-8 rounded-full ${edit.color === c ? 'ring-2 ring-emerald ring-offset-2' : ''}`} style={{ background: c }} aria-label={c} />)}</div>
+                <div className="flex gap-1.5 pt-1">{['#04432F', '#007F58', '#05704F', '#17201D'].map((c) => <button key={c} onClick={() => setEdit({ ...edit, color: c })} className={`size-8 rounded-full ${edit.color === c ? 'ring-2 ring-emerald ring-offset-2' : ''}`} style={{ background: c }} aria-label={c} />)}</div>
               </Field>
             </div>
             <Field label={tr('Working hours', 'مواعيد العمل')}>

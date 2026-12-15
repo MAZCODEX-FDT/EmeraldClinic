@@ -11,7 +11,7 @@ import { toothLook } from '../teeth'
 
 const branchOf = (d: DB) => mainBranch(d)
 
-/** Branded A4 "written plan" — letterhead per Emerald stationery (ghost-mark corners, emerald corner triangles, footer line). */
+/** Branded A4 "written plan" — letterhead per Emarled stationery (ghost-mark corners, emerald corner triangles, footer line). */
 export default function PlanPrint() {
   const { id } = useParams()
   const [qs] = useSearchParams()
@@ -63,8 +63,8 @@ export default function PlanPrint() {
             <p className="font-display mt-6 max-w-sm text-lg leading-snug text-deep">{tr('Your plan, written first. Take it home and decide in your own time.', 'خطتك مكتوبة قبل ما نبدأ. خدها البيت وقرر براحتك.')}</p>
           </div>
           <DentalArch width={260} className="w-[52mm]" showNumbers={false}
-            fill={(g) => (marked.has(g.fdi) ? '#1F7A5C' : toothLook(chart, g.fdi).missing ? 'transparent' : '#FFFFFF')}
-            stroke={(g) => (marked.has(g.fdi) ? '#0E4D3C' : '#BFE3D3')} />
+            fill={(g) => (marked.has(g.fdi) ? '#007F58' : toothLook(chart, g.fdi).missing ? 'transparent' : '#FFFFFF')}
+            stroke={(g) => (marked.has(g.fdi) ? '#04432F' : '#BFE3D3')} />
         </section>
 
         <table className="relative mt-10 w-full text-sm">
