@@ -69,7 +69,7 @@ export default function Visit() {
       </section>
 
       {/* the visit, step by step */}
-      <section className="bg-white px-5 py-24 md:px-10">
+      <section className="bg-mist px-5 py-24 md:px-10">
         <div className="mx-auto max-w-[72rem]">
           <p className="eyebrow text-emerald">{t.journey.eyebrow}</p>
           <h2 className={`${lang === 'ar' ? 'font-ar-display leading-tight' : 'font-display tracking-[-0.02em]'} mt-4 max-w-3xl text-4xl font-bold text-charcoal md:text-6xl`}>{t.journey.title}</h2>
@@ -90,7 +90,7 @@ export default function Visit() {
       </section>
 
       {/* practical: bring / time / cost */}
-      <section className="bg-cloud px-5 py-24 md:px-10">
+      <section className="bg-ivory px-5 py-24 md:px-10">
         <div className="mx-auto grid max-w-[88rem] gap-4 lg:grid-cols-3">
           <div className="rounded-[2rem] bg-white p-8">
             <h2 className="font-display text-2xl font-semibold text-charcoal">{L('What to bring', 'هات معاك إيه')}</h2>
@@ -115,7 +115,7 @@ export default function Visit() {
 
       {/* reassurance quote */}
       {quote && (
-        <section className="bg-white px-5 py-24 text-center md:px-10">
+        <section className="bg-beige px-5 py-24 text-center md:px-10">
           <div className="mx-auto max-w-3xl">
             <div className="flex justify-center gap-1 text-emerald">{Array.from({ length: 5 }).map((_, i) => <Star key={i} className="size-5 fill-current" />)}</div>
             <blockquote className={`${lang === 'ar' ? 'font-ar-display' : 'font-display'} mt-6 text-3xl leading-snug text-charcoal md:text-4xl`}>“{quote.review}”</blockquote>

@@ -88,7 +88,7 @@ export default function TreatmentDetail() {
         </div>
       </section>
       {docs.length > 0 && (
-        <section className="bg-white px-5 py-24 md:px-10">
+        <section className="bg-beige px-5 py-24 md:px-10">
           <div className="mx-auto max-w-[88rem]">
             <h2 className={`${lang === 'ar' ? 'font-ar-display' : 'font-display'} text-3xl font-semibold text-charcoal md:text-4xl`}>{L('Doctors for this treatment', 'الأطباء المختصين')}</h2>
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:max-w-3xl">{docs.map((d) => <DoctorPhotoCard key={d.id} d={d} serviceId={s.id} />)}</div>
