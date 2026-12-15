@@ -24,13 +24,13 @@ export function WrittenPlan() {
   const marked: Record<number, string> = { 36: '#007F58', 25: '#BFE3D3' }
 
   return (
-    <section className="bg-white">
+    <section className="glow-bg">
       <ContainerScroll
         title={
           <>
-            <p className="eyebrow text-emerald">{t.plan.eyebrow}</p>
-            <h2 className="font-display mt-4 text-4xl leading-[1.05] font-semibold tracking-[-0.02em] text-deep md:text-6xl">{t.plan.title}</h2>
-            <p className="mx-auto mt-6 mb-20 max-w-2xl text-lg leading-relaxed text-charcoal/70">{t.plan.sub}</p>
+            <p className="eyebrow text-jade">{t.plan.eyebrow}</p>
+            <h2 className="font-display mt-4 text-4xl leading-[1.05] font-semibold tracking-[-0.02em] text-ivory md:text-6xl">{t.plan.title}</h2>
+            <p className="mx-auto mt-6 mb-20 max-w-2xl text-lg leading-relaxed text-ivory/75">{t.plan.sub}</p>
           </>
         }
       >

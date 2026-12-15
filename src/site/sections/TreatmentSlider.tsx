@@ -33,7 +33,7 @@ export function TreatmentSlider() {
   }
 
   return (
-    <section ref={root} className="bg-mist py-24 md:py-32">
+    <section ref={root} className="bg-ivory py-24 md:py-32">
       <div className="mx-auto flex max-w-[88rem] flex-col gap-6 px-5 md:flex-row md:items-end md:justify-between md:px-10">
         <h2 className={lang === 'ar' ? 'font-ar-display text-5xl leading-tight text-charcoal md:text-6xl' : 'font-display text-5xl leading-[0.95] tracking-[-0.02em] text-charcoal md:text-6xl'}>
           <span className="thin block">{L('Our', 'علاجات')}</span><span className="block font-semibold">{L('Treatments', 'Emarled')}</span>

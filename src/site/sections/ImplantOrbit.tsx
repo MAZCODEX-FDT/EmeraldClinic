@@ -27,9 +27,9 @@ export function ImplantOrbit() {
   ]
 
   return (
-    <section ref={root} className="relative overflow-hidden bg-white px-5 py-24 md:px-10 md:py-32">
+    <section ref={root} className="relative overflow-hidden bg-beige px-5 py-24 md:px-10 md:py-32">
       <div className="mx-auto max-w-[88rem]">
-        <span className="rounded-full bg-cloud px-3 py-1 text-xs text-stone">{L('Technology', 'التكنولوجيا')}</span>
+        <span className="rounded-full bg-ivory px-3 py-1 text-xs text-taupe">{L('Technology', 'التكنولوجيا')}</span>
         <h2 className={`${lang === 'ar' ? 'font-ar-display leading-tight' : 'font-display leading-[1.02] tracking-[-0.02em]'} mt-5 max-w-3xl text-4xl text-charcoal md:text-6xl`}>
           {L('Implants, only when', 'الزراعة، بس لما')} <span className="thin text-emerald">{L('a tooth truly can’t be saved', 'السنة فعلًا مينفعش تتنقذ')}</span>
         </h2>

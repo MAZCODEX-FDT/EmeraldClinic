@@ -21,7 +21,7 @@ export function Statement() {
   const big = ar ? 'font-ar-display text-[2.6rem] leading-[1.15] md:text-7xl' : 'font-display text-[2.7rem] leading-[0.95] tracking-[-0.03em] md:text-[5.6rem]'
 
   return (
-    <section ref={root} className="relative overflow-hidden bg-white px-5 py-24 md:px-10 md:py-36">
+    <section ref={root} className="relative overflow-hidden bg-beige px-5 py-24 md:px-10 md:py-36">
       <div className="mx-auto max-w-[88rem]">
         <div className="flex items-start justify-between text-xs text-charcoal/60">
           <p className="max-w-[14rem]">{L('Dentistry built on diagnosis first, treatment second.', 'طب أسنان بيبدأ بالتشخيص، وبعدين العلاج.')}</p>

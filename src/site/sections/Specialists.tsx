@@ -46,8 +46,8 @@ export function Specialists({ compact = false }: { compact?: boolean }) {
   const go = (d: number) => setI((v) => v + d)
 
   return (
-    <section ref={root} className={`bg-white px-5 md:px-10 ${compact ? 'py-10' : 'py-24 md:py-32'}`}>
-      <div className="relative mx-auto max-w-[80rem] overflow-hidden rounded-[2.5rem] bg-mist px-6 pt-10 pb-10 md:px-14 md:pt-14">
+    <section ref={root} className={`bg-ivory px-5 md:px-10 ${compact ? 'py-10' : 'py-24 md:py-32'}`}>
+      <div className="relative mx-auto max-w-[80rem] overflow-hidden rounded-[2.5rem] bg-beige px-6 pt-10 pb-10 md:px-14 md:pt-14">
         <div className="flex items-start justify-between">
           <div>
             <p className="eyebrow flex items-center gap-2 text-charcoal"><Plus className="size-3.5" />{L('Our specialists', 'أطباؤنا')}</p>
