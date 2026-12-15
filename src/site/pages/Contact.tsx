@@ -85,7 +85,7 @@ export default function Contact() {
                     <label className="block text-sm font-medium text-deep md:col-span-2">{L('Your message', 'رسالتك')}
                       <textarea rows={4} maxLength={2000} value={f.message} onChange={(e) => setF({ ...f, message: e.target.value })} className={input + ' resize-none'} /></label>
                     <label className="flex items-start gap-3 text-sm text-charcoal md:col-span-2">
-                      <input type="checkbox" checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} className="mt-0.5 size-4 accent-[#0E4D3C]" />
+                      <input type="checkbox" checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} className="mt-0.5 size-4 accent-[#04432F]" />
                       {L('I agree that the clinic may contact me about my message.', 'أوافق على أن تتواصل معي العيادة بخصوص رسالتي.')}
                     </label>
                   </div>

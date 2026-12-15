@@ -1,47 +1,60 @@
 import { useLang } from '@/lib/i18n'
 
+/** Width ÷ height of the final mark and horizontal lockup (branding/logo-final/svg). */
+const MARK_RATIO = 375.12 / 257.04
+const LOCKUP_RATIO = 375.12 / 127.92
+
 /**
- * Emerald's mark (brand guidelines v2): a tooth built from four overlapping translucent forms,
- * two halves and two crown ellipses. "light" is the colourway for light backgrounds,
- * "dark" the one for Emerald Deep. Exported from the brand guidelines in Canva.
+ * Emarled's mark (final logo, Dec 2026): a looped "e" that runs into a smile.
+ * "light" is the colourway for light backgrounds (Emerald Deep), "dark" the one for
+ * Emerald Deep backgrounds (Ivory). `size` is the mark's height in px; the mark is wider than tall.
  */
 export function Mark({ size = 40, tone = 'light', className = '', opacity }: { size?: number; tone?: 'light' | 'dark'; className?: string; opacity?: number }) {
   return (
     <img
-      src={tone === 'dark' ? '/img/mark-dark.webp' : '/img/mark-light.webp'}
-      width={size}
+      src={tone === 'dark' ? '/brand/emarled-mark-ivory.svg' : '/brand/emarled-mark-green.svg'}
+      width={Math.round(size * MARK_RATIO)}
       height={size}
       alt=""
       aria-hidden
       draggable={false}
-      className={`select-none ${className}`}
+      className={`select-none object-contain ${className}`}
       style={opacity === undefined ? undefined : { opacity }}
     />
   )
 }
 
 /**
- * The primary logo: mark + wordmark. English: EMARLED in Italiana (+8% tracking) with
- * DENTAL CLINIC in Jost Medium (+50%) centred under it. Italiana gets a hairline stroke so it holds up at nav sizes. The name stays in Latin letters in Arabic too (strategy: one spelling everywhere); the Arabic sub-line is in Tajawal.
+ * The primary logo. English uses the outlined horizontal lockup from the final logo files:
+ * lowercase "emarled" (Nunito Black) with "dental clinic" (Nunito ExtraBold, spaced) under it.
+ * Arabic keeps the Latin wordmark (one spelling everywhere) with "لطب الأسنان" under it, as in the
+ * stacked Arabic lockup; Noto Kufi Arabic stands in for Milligram until its licence is bought.
+ * `size` is roughly the mark's height in px.
  */
 export function Logo({ light = false, size = 38 }: { light?: boolean; size?: number }) {
   const { lang } = useLang()
-  const name = light ? 'text-ivory' : 'text-deep'
-  const sub = light ? 'text-gold' : 'text-emerald'
+  if (lang === 'ar') {
+    const name = light ? 'text-ivory' : 'text-deep'
+    const sub = light ? 'text-beige' : 'text-emerald'
+    return (
+      <span className="inline-flex items-center gap-2" dir="ltr">
+        <Mark size={size * 0.95} tone={light ? 'dark' : 'light'} />
+        <span className="flex flex-col items-center leading-none">
+          <span className={name} style={{ fontFamily: 'Nunito, sans-serif', fontWeight: 900, fontSize: size * 0.72, letterSpacing: '-0.01em' }}>emarled</span>
+          <span className={sub} style={{ fontFamily: '"Noto Kufi Arabic", sans-serif', fontWeight: 700, fontSize: size * 0.34, marginTop: size * 0.08 }} dir="rtl">لطب الأسنان</span>
+        </span>
+      </span>
+    )
+  }
+  const h = size * 1.6
   return (
-    <span className="inline-flex items-center gap-2.5" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
-      <Mark size={size} tone={light ? 'dark' : 'light'} />
-      {lang === 'ar' ? (
-        <span className="flex flex-col items-center leading-none">
-          <span className={`text-[1.45rem] font-bold ${name}`} style={{ fontFamily: 'Italiana, serif', fontWeight: 400, WebkitTextStroke: '0.6px currentColor', letterSpacing: '0.08em' }}>EMARLED</span>
-          <span className={`mt-0.5 text-[0.72rem] font-medium ${sub}`} style={{ fontFamily: 'Tajawal, sans-serif' }}>لطب الأسنان</span>
-        </span>
-      ) : (
-        <span className="flex flex-col items-center leading-none">
-          <span className={`text-[1.7rem] tracking-[0.08em] ${name}`} style={{ fontFamily: 'Italiana, serif', fontWeight: 400, WebkitTextStroke: '0.6px currentColor' }}>EMARLED</span>
-          <span className={`mt-1 ps-[0.5em] text-[0.62rem] tracking-[0.5em] ${sub}`} style={{ fontFamily: 'Jost, sans-serif', fontWeight: 500 }}>DENTAL CLINIC</span>
-        </span>
-      )}
-    </span>
+    <img
+      src={light ? '/brand/emarled-logo-horizontal-ivory.svg' : '/brand/emarled-logo-horizontal-green.svg'}
+      width={Math.round(h * LOCKUP_RATIO)}
+      height={Math.round(h)}
+      alt="Emarled Dental Clinic"
+      draggable={false}
+      className="select-none"
+    />
   )
 }

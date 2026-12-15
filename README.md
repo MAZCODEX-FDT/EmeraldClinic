@@ -1,6 +1,6 @@
-# Emerald Dental Clinic · إميرالد لطب الأسنان
+# Emarled Dental Clinic · Emarled لطب الأسنان
 
-A bilingual (Arabic RTL / English) clinic website plus a full clinic dashboard, built by MAZCODEX on the Emerald brand identity v1.0.
+A bilingual (Arabic RTL / English) clinic website plus a full clinic dashboard, built by MAZCODEX on the Emarled brand identity v1.0.
 
 ## Stack
 - React 19 + Vite + TypeScript + Tailwind CSS v4

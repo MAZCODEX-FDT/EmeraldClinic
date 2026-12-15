@@ -64,8 +64,8 @@ export function ToothExplorer() {
             selected={sel?.fdi ?? null}
             onSelect={setSel}
             onHover={setHover}
-            fill={(g) => (sel?.fdi === g.fdi ? '#1F7A5C' : active === g.type ? '#BFE3D3' : '#F7F4EE')}
-            stroke={(g) => (active === g.type ? '#1F7A5C' : '#BFE3D3')}
+            fill={(g) => (sel?.fdi === g.fdi ? '#007F58' : active === g.type ? '#BFE3D3' : '#FBF8F1')}
+            stroke={(g) => (active === g.type ? '#007F58' : '#BFE3D3')}
           />
         </div>
       </div>

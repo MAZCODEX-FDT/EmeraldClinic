@@ -13,7 +13,7 @@ export function Cta() {
         <div className="absolute -top-40 left-1/2 size-[36rem] -translate-x-1/2 rounded-full bg-jade/15 blur-3xl" />
         <div className="relative">
           <h2 className="font-display text-4xl font-bold tracking-[-0.02em] text-ivory md:text-7xl">
-            <ShinyText key={lang} text={t.cta.title} color="#F7F4EE" shineColor="#A8D8C1" speed={3.5} />
+            <ShinyText key={lang} text={t.cta.title} color="#FBF8F1" shineColor="#A8D8C1" speed={3.5} />
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg text-jade">{t.cta.sub}</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">

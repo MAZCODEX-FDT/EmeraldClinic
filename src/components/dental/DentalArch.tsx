@@ -56,7 +56,7 @@ type Props = {
   labelColor?: string
 }
 
-export function DentalArch({ width = 420, fill, stroke, selected, onSelect, onHover, showNumbers = true, marker, className = '', labelColor = '#8C8F8D' }: Props) {
+export function DentalArch({ width = 420, fill, stroke, selected, onSelect, onHover, showNumbers = true, marker, className = '', labelColor = '#686F6A' }: Props) {
   const H = width * 1.08
   const teeth = useMemo(() => archLayout(width, H), [width, H])
   return (
@@ -83,18 +83,18 @@ export function DentalArch({ width = 420, fill, stroke, selected, onSelect, onHo
             <g transform={`translate(${t.x} ${t.y}) rotate(${t.rot})`}>
               <rect
                 x={-t.w / 2} y={-t.h / 2} width={t.w} height={t.h} rx={rx}
-                fill={fill ? fill(t) : '#F7F4EE'}
-                stroke={sel ? '#0E4D3C' : stroke ? stroke(t) : '#BFE3D3'}
+                fill={fill ? fill(t) : '#FBF8F1'}
+                stroke={sel ? '#04432F' : stroke ? stroke(t) : '#BFE3D3'}
                 strokeWidth={sel ? 3 : 1.6}
                 style={{ transition: 'fill .35s, stroke .25s, transform .35s', transformBox: 'fill-box', transformOrigin: 'center', transform: sel ? 'scale(1.12)' : undefined }}
               />
               {t.type !== 'front' && (
-                <path d={`M${-t.w * 0.22} 0 Q0 ${t.h * 0.12} ${t.w * 0.22} 0`} fill="none" stroke={sel ? '#0E4D3C' : 'rgba(14,77,60,.25)'} strokeWidth={1.2} strokeLinecap="round" />
+                <path d={`M${-t.w * 0.22} 0 Q0 ${t.h * 0.12} ${t.w * 0.22} 0`} fill="none" stroke={sel ? '#04432F' : 'rgba(14,77,60,.25)'} strokeWidth={1.2} strokeLinecap="round" />
               )}
               {marker?.(t)}
             </g>
             {showNumbers && (
-              <text x={lx} y={ly} textAnchor="middle" dominantBaseline="middle" fontSize={width * 0.024} fill={sel ? '#0E4D3C' : labelColor} fontFamily="Inter" fontWeight={sel ? 700 : 500}>
+              <text x={lx} y={ly} textAnchor="middle" dominantBaseline="middle" fontSize={width * 0.024} fill={sel ? '#04432F' : labelColor} fontFamily="Inter" fontWeight={sel ? 700 : 500}>
                 {t.fdi}
               </text>
             )}
