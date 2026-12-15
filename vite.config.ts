@@ -3,14 +3,14 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 import path from 'node:path'
 
-// Absolute /img/ references in the code follow the build's base path:
+// Absolute /img/ and /brand/ references in the code follow the build's base path:
 // ARTIFACT=1 (relative build, GitHub Pages) → ./img/, MAZMED=1 (served by MazMed under /_site/) → /_site/img/
-const imagesPrefix = process.env.MAZMED ? '/_site/img/' : process.env.ARTIFACT ? './img/' : null
+const assetPrefix = process.env.MAZMED ? '/_site/' : process.env.ARTIFACT ? './' : null
 const relativeImages = {
   name: 'relative-images',
   transform(code: string, id: string) {
-    if (!imagesPrefix || !/\/src\/.*\.(t|j)sx?$/.test(id)) return
-    return code.replace(/(['"`])\/img\//g, `$1${imagesPrefix}`)
+    if (!assetPrefix || !/\/src\/.*\.(t|j)sx?$/.test(id)) return
+    return code.replace(/(['"`])\/(img|brand)\//g, `$1${assetPrefix}$2/`)
   },
 }
 
