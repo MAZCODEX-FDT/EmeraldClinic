@@ -1,4 +1,4 @@
-/** Monoline dental icon set, drawn to match the Emarled mark (rounded caps, single stroke). */
+/** Monoline dental icon set, drawn to match the Emerald mark (rounded caps, single stroke). */
 const tooth = 'M8.2 3.2C5.9 3.2 4.6 5 4.6 7.2c0 2.6 1.5 4 2 6.6.4 2.2.7 4.9 2 4.9s1.5-3.3 2.2-4.8c.4-.8 1-1.1 1.4-1.1s1 .3 1.4 1.1c.7 1.5.9 4.8 2.2 4.8s1.6-2.7 2-4.9c.5-2.6 2-4 2-6.6 0-2.2-1.3-4-3.6-4-1.9 0-3 1.1-4 1.1s-2.1-1.1-4-1.1Z'
 
 const extra: Record<string, React.ReactNode> = {

@@ -49,11 +49,11 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-24 flex items-end justify-between gap-6 overflow-hidden">
-          <p className="select-none text-[20vw] leading-[0.8] tracking-[-0.02em] text-ivory/[0.07] md:text-[15vw]" style={{ fontFamily: 'Nunito, sans-serif', fontWeight: 900 }} dir="ltr" aria-hidden>emarled</p>
+          <p className="select-none text-[20vw] leading-[0.8] tracking-[-0.02em] text-ivory/[0.07] md:text-[15vw]" style={{ fontFamily: 'Nunito, sans-serif', fontWeight: 900 }} dir="ltr" aria-hidden>emerald</p>
           <Mark size={96} className="mb-4 hidden shrink-0 opacity-30 md:block" tone="dark" />
         </div>
         <div className="mt-6 flex flex-col justify-between gap-3 border-t border-ivory/10 pt-6 text-xs text-ivory/50 md:flex-row">
-          <p>© {new Date().getFullYear()} Emarled Dental Clinic · Medical Center 3. {t.footer.rights}</p>
+          <p>© {new Date().getFullYear()} Emerald Dental Clinic · Medical Center 3. {t.footer.rights}</p>
           <div className="flex gap-6"><Link to="/blog" className="hover:text-ivory">{t.nav.blog}</Link><Link to="/dashboard" className="hover:text-ivory">{t.nav.dashboard}</Link><a href="https://mazcodex.com" target="_blank" rel="noopener noreferrer" className="hover:text-ivory">{t.footer.made}</a></div>
         </div>
       </div>

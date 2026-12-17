@@ -11,7 +11,7 @@ import { toothLook } from '../teeth'
 
 const branchOf = (d: DB) => mainBranch(d)
 
-/** Branded A4 "written plan" — letterhead per Emarled stationery (ghost-mark corners, emerald corner triangles, footer line). */
+/** Branded A4 "written plan" — letterhead per Emerald stationery (ghost-mark corners, emerald corner triangles, footer line). */
 export default function PlanPrint() {
   const { id } = useParams()
   const [qs] = useSearchParams()
