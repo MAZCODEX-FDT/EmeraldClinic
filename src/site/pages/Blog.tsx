@@ -37,8 +37,8 @@ export function BlogIndex() {
   const { lang } = useLang()
   const posts = useLivePosts()
   const ar = lang === 'ar'
-  useMeta(ar ? 'مقالات عن صحة الأسنان | Emarled لطب الأسنان' : 'Dental health articles | Emarled Dental Clinic',
-    ar ? 'مقالات بسيطة من أطباء Emarled عن الوقاية والحشو واللثة والتجميل وأسنان الأطفال.' : 'Plain-language articles from the Emarled dentists on prevention, fillings, gums, cosmetic care and children\'s teeth.')
+  useMeta(ar ? 'مقالات عن صحة الأسنان | Emerald لطب الأسنان' : 'Dental health articles | Emerald Dental Clinic',
+    ar ? 'مقالات بسيطة من أطباء Emerald عن الوقاية والحشو واللثة والتجميل وأسنان الأطفال.' : 'Plain-language articles from the Emerald dentists on prevention, fillings, gums, cosmetic care and children\'s teeth.')
   return (
     <>
       <PageHero eyebrow={ar ? 'المدونة' : 'Journal'} title={ar ? 'نشرح قبل ما نعالج.' : 'We explain before we treat.'} sub={ar ? 'مقالات قصيرة تساعدك تفهم سنانك وتقرر وانت مرتاح.' : 'Short reads that help you understand your teeth and decide with confidence.'} />
@@ -59,7 +59,7 @@ export function BlogArticle() {
   const ar = lang === 'ar'
   const posts = useLivePosts()
   const post = posts.find((p) => p.slug === slug)
-  useMeta(post ? `${l(post, 'title')} | ${ar ? 'Emarled لطب الأسنان' : 'Emarled Dental Clinic'}` : (ar ? 'المقال غير متاح' : 'Article not available'), post ? l(post, 'excerpt') : '')
+  useMeta(post ? `${l(post, 'title')} | ${ar ? 'Emerald لطب الأسنان' : 'Emerald Dental Clinic'}` : (ar ? 'المقال غير متاح' : 'Article not available'), post ? l(post, 'excerpt') : '')
   const Back = ar ? ArrowRight : ArrowLeft
   const back = <Link to="/blog" className="inline-flex items-center gap-2 text-sm text-emerald hover:text-deep"><Back className="size-4" />{ar ? 'كل المقالات' : 'All articles'}</Link>
 

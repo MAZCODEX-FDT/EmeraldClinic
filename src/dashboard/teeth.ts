@@ -1,6 +1,6 @@
 import type { DentalChartEntry, ToothCondition } from '@/lib/store'
 
-/** MazMed ToothConditions::CONDITIONS, with chart colours in the Emarled palette. */
+/** MazMed ToothConditions::CONDITIONS, with chart colours in the Emerald palette. */
 export const CONDITIONS: Record<ToothCondition, { en: string; ar: string; fill: string; stroke: string }> = {
   caries: { en: 'Caries', ar: 'تسوس', fill: '#17201D', stroke: '#17201D' },
   fracture: { en: 'Fracture', ar: 'كسر', fill: '#E9DCC3', stroke: '#17201D' },

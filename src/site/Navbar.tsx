@@ -58,7 +58,7 @@ export function Navbar() {
     <>
       <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ease-premium ${scrolled ? 'py-3' : 'py-5'}`}>
         <div className={`mx-auto flex max-w-7xl items-center justify-between gap-6 rounded-full px-4 py-2.5 transition-all duration-500 md:px-6 ${scrolled ? 'mx-3 border border-deep/10 bg-ivory/80 shadow-[0_10px_40px_-20px_rgba(14,77,60,.35)] backdrop-blur-xl md:mx-auto' : ''}`}>
-          <Link to="/" aria-label="Emarled Dental Clinic"><Logo light={darkHero} size={34} /></Link>
+          <Link to="/" aria-label="Emerald Dental Clinic"><Logo light={darkHero} size={34} /></Link>
           <nav className="hidden items-center gap-1 lg:flex">
             {links.map((l) => (
               <NavLink key={l.to} to={l.to}

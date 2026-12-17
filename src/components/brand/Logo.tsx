@@ -5,14 +5,14 @@ const MARK_RATIO = 375.12 / 257.04
 const LOCKUP_RATIO = 375.12 / 127.92
 
 /**
- * Emarled's mark (final logo, Dec 2026): a looped "e" that runs into a smile.
+ * Emerald's mark (final logo, Dec 2026): a looped "e" that runs into a smile.
  * "light" is the colourway for light backgrounds (Emerald Deep), "dark" the one for
  * Emerald Deep backgrounds (Ivory). `size` is the mark's height in px; the mark is wider than tall.
  */
 export function Mark({ size = 40, tone = 'light', className = '', opacity }: { size?: number; tone?: 'light' | 'dark'; className?: string; opacity?: number }) {
   return (
     <img
-      src={tone === 'dark' ? '/brand/emarled-mark-ivory.svg' : '/brand/emarled-mark-green.svg'}
+      src={tone === 'dark' ? '/brand/emerald-mark-ivory.svg' : '/brand/emerald-mark-green.svg'}
       width={Math.round(size * MARK_RATIO)}
       height={size}
       alt=""
@@ -26,7 +26,7 @@ export function Mark({ size = 40, tone = 'light', className = '', opacity }: { s
 
 /**
  * The primary logo. English uses the outlined horizontal lockup from the final logo files:
- * lowercase "emarled" (Nunito Black) with "dental clinic" (Nunito ExtraBold, spaced) under it.
+ * lowercase "emerald" (Nunito Black) with "dental clinic" (Nunito ExtraBold, spaced) under it.
  * Arabic keeps the Latin wordmark (one spelling everywhere) with "لطب الأسنان" under it, as in the
  * stacked Arabic lockup; Noto Kufi Arabic stands in for Milligram until its licence is bought.
  * `size` is roughly the mark's height in px.
@@ -40,7 +40,7 @@ export function Logo({ light = false, size = 38 }: { light?: boolean; size?: num
       <span className="inline-flex items-center gap-2" dir="ltr">
         <Mark size={size * 0.95} tone={light ? 'dark' : 'light'} />
         <span className="flex flex-col items-center leading-none">
-          <span className={name} style={{ fontFamily: 'Nunito, sans-serif', fontWeight: 900, fontSize: size * 0.72, letterSpacing: '-0.01em' }}>emarled</span>
+          <span className={name} style={{ fontFamily: 'Nunito, sans-serif', fontWeight: 900, fontSize: size * 0.72, letterSpacing: '-0.01em' }}>emerald</span>
           <span className={sub} style={{ fontFamily: '"Noto Kufi Arabic", sans-serif', fontWeight: 700, fontSize: size * 0.34, marginTop: size * 0.08 }} dir="rtl">لطب الأسنان</span>
         </span>
       </span>
@@ -49,10 +49,10 @@ export function Logo({ light = false, size = 38 }: { light?: boolean; size?: num
   const h = size * 1.6
   return (
     <img
-      src={light ? '/brand/emarled-logo-horizontal-ivory.svg' : '/brand/emarled-logo-horizontal-green.svg'}
+      src={light ? '/brand/emerald-logo-horizontal-ivory.svg' : '/brand/emerald-logo-horizontal-green.svg'}
       width={Math.round(h * LOCKUP_RATIO)}
       height={Math.round(h)}
-      alt="Emarled Dental Clinic"
+      alt="Emerald Dental Clinic"
       draggable={false}
       className="select-none"
     />
