@@ -80,6 +80,9 @@ npm run build    # outputs dist/ (SPA — configure the host to rewrite all rout
 For Bluehost / Apache, `public/.htaccess` already rewrites routes to `index.html`.
 
 ## Analytics
+`npm run build` uses the clinic's own Google Analytics property (`G-XWYL3L3G5G`, set in `package.json`); set
+`VITE_GA4_ID` in the shell to use another one. The preview and MazMed builds carry no Analytics.
+
 Google Analytics 4 and the Meta Pixel load only when their IDs are set at build time:
 `VITE_GA4_ID=G-XXXXXXXXXX` and `VITE_META_PIXEL_ID=123456789012345` in `.env.local` (or the build
 server's environment). Empty means off. Bookings, contact-form requests, WhatsApp and phone clicks
