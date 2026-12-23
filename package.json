@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && VITE_GA4_ID=${VITE_GA4_ID:-G-XWYL3L3G5G} vite build",
     "lint": "oxlint",
     "preview": "vite preview",
     "build:preview": "ARTIFACT=1 VITE_HASH_ROUTER=1 vite build --base ./ --outDir dist-preview",
